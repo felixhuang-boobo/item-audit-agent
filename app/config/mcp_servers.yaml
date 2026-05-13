@@ -1,0 +1,11 @@
+﻿mcp_servers:
+  sql-query:
+    transport: "stdio"
+    command: "uvx"
+    args:
+      - "--index-url"
+      - "https://nexus.yamibuy.net/repository/pypi-public/simple/"
+      - "yami-sql-mcp"
+    env:
+      SQL_MCP_ENVIRONMENTS: "${SQL_MCP_ENVIRONMENTS}"
+      SQL_MCP_DATA_DIR: ""

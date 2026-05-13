@@ -1,0 +1,35 @@
+﻿audit_types:
+  new_item_audit:
+    name: "新品审核"
+    prompt_template: "prompts/new_item_audit.md"
+    tools: ["execute_sql_query", "get_table_schema", "search_graph", "image_analysis", "brand_check"]
+    max_iterations: 10
+    timeout: 60
+
+  price_audit:
+    name: "价格审核"
+    prompt_template: "prompts/price_audit.md"
+    tools: ["execute_sql_query", "get_table_schema", "search_graph", "price_comparison"]
+    max_iterations: 5
+    timeout: 30
+
+  image_audit:
+    name: "图片审核"
+    prompt_template: "prompts/image_audit.md"
+    tools: ["image_analysis", "watermark_detection", "execute_sql_query"]
+    max_iterations: 8
+    timeout: 45
+
+  update_audit:
+    name: "商品更新审核"
+    prompt_template: "prompts/update_audit.md"
+    tools: ["execute_sql_query", "get_table_schema", "diff_analysis", "image_analysis"]
+    max_iterations: 8
+    timeout: 45
+
+  category_recommendation:
+    name: "分类推荐"
+    prompt_template: "prompts/category_recommendation.md"
+    tools: ["execute_sql_query", "get_table_schema", "search_graph"]
+    max_iterations: 5
+    timeout: 30
