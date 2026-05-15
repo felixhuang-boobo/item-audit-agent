@@ -19,6 +19,9 @@ class Settings(BaseSettings):
     # MCP sql-query 数据库连接 JSON（必需）
     SQL_MCP_ENVIRONMENTS: str
 
+    # 联网搜索 Tavily API Key（可选，不配置则降级到 DuckDuckGo）
+    TAVILY_API_KEY: str = ""
+
     # 日志级别
     LOG_LEVEL: str = "DEBUG"
 

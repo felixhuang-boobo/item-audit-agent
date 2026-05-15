@@ -2,16 +2,16 @@
   new_item_audit:
     name: "新品审核"
     prompt_template: "prompts/new_item_audit.md"
-    tools: ["execute_sql_query", "get_table_schema", "search_graph", "image_analysis", "brand_check"]
-    max_iterations: 10
-    timeout: 60
+    tools: ["execute_sql_query", "get_table_schema", "search_graph", "image_analysis", "brand_check", "web_search"]
+    max_iterations: 12
+    timeout: 90
 
   price_audit:
     name: "价格审核"
     prompt_template: "prompts/price_audit.md"
-    tools: ["execute_sql_query", "get_table_schema", "search_graph", "price_comparison"]
-    max_iterations: 5
-    timeout: 30
+    tools: ["execute_sql_query", "get_table_schema", "search_graph", "price_comparison", "web_search"]
+    max_iterations: 8
+    timeout: 45
 
   image_audit:
     name: "图片审核"

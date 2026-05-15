@@ -6,6 +6,7 @@ from app.tools.watermark_detection import watermark_detection
 from app.tools.brand_check import brand_check
 from app.tools.price_comparison import price_comparison
 from app.tools.diff_analysis import diff_analysis
+from app.tools.web_search import web_search
 
 
 def load_custom_tools() -> Dict[str, BaseTool]:
@@ -16,4 +17,5 @@ def load_custom_tools() -> Dict[str, BaseTool]:
         "brand_check": brand_check,
         "price_comparison": price_comparison,
         "diff_analysis": diff_analysis,
+        "web_search": web_search,
     }
